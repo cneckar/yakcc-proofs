@@ -1,0 +1,89 @@
+Yakcc Collateral & Benchmark Execution Plan
+1. Executive Summary
+This document outlines the architecture and execution strategy for the three primary validation benchmarks of the Yakcc (LibrAIrian) project. The objective is to produce undeniable, mathematically verifiable proof that deterministic code assembly (Yakcc) supersedes generative LLM workflows in both economic efficiency and security. This collateral will serve as the primary wedge for adoption and investment.
+
+2. Phase I: The Clock-Cycle Arbitrage Benchmark (Compute/Economic Proof)
+Objective: Demonstrate the massive divergence in compute overhead and API costs between standard LLM code generation and Yakcc's atomic retrieval model at scale.
+
+Target Audience: Portfolio managers and venture funds evaluating the next decade of AI infrastructure. The demonstration must frame deterministic assembly not just as a technical optimization, but as a critical arbitrage opportunity across a portfolio of early-stage software investments.
+
+Implementation Strategy:
+
+The Simulation Engine: Build a headless test runner that simulates a decentralized agent economy processing a backlog of 10,000 standard repository tasks (e.g., parsers, state routers, data coercers).
+
+Control Group (Generative): Agents use standard prompt-to-code pipelines (e.g., Claude/GPT-4). Log the exact API cost, time-to-first-token, test-cycle time, and error rate for generating ASTs from scratch.
+
+Test Group (Yakcc): Agents intercept the intent, query the local SQLite registry, and compose existing BlockMerkleRoot atoms.
+
+The Output Artifact: A live, side-by-side terminal ticker (or web dashboard).
+
+Left column: Rapidly escalating dollar amounts and clock cycles for the generative model.
+
+Right column: Flatlined, near-zero cost and millisecond execution times for the assembly model.
+
+GitHub Project Deliverables:
+
+[ ] benchmarks/arbitrage/runner.ts: The dual-path execution engine.
+
+[ ] benchmarks/arbitrage/corpus.json: The 10,000 task intent definitions.
+
+[ ] docs/arbitrage_report.md: Automated markdown generator summarizing the final economic delta.
+
+3. Phase II: The Zero-Day Interdiction Demo (Security Proof)
+Objective: Prove mathematically that generative and import-heavy workflows introduce massive, unnecessary attack surfaces, while Yakcc compilation strips them away completely.
+
+Target Audience: Private cyber response teams and operations managing sovereignty-as-a-service platforms. The ability to guarantee a stripped, verifiable execution path is the exact interdiction capability required when securing infrastructure for high-risk, high-net-worth environments.
+
+Implementation Strategy:
+
+The Target: Select a notoriously bloated, heavily relied-upon NPM package that has a well-documented, recent CVE in one of its sub-dependencies.
+
+The Execution: Write a minimal application that imports this bloated library to perform a single, simple function (e.g., formatting a date or validating a string).
+
+The Shave Protocol: Run the application through yakcc shave live.
+
+The Output Artifact: A visual diff generating two dependency trees.
+
+Tree 1: The original application showing the massive, sprawling dependency graph and the red-highlighted CVE execution path.
+
+Tree 2: The Yakcc output, mathematically demonstrating that 98% of the library was discarded as dead weight, leaving only the immutable, atomic primitives necessary for the single function. The CVE vector is physically removed from the compiled output.
+
+GitHub Project Deliverables:
+
+[ ] demos/interdiction/target-app/: The vulnerable baseline application.
+
+[ ] demos/interdiction/shave-script.sh: The live execution script mapping the AST decomposition.
+
+[ ] demos/interdiction/security-proof.txt: The cryptographic hash proving the absence of the vulnerable code blocks in the final output.
+
+4. Phase III: The Global Collapse Visualization (Paradigm Proof)
+Objective: Provide a visceral, irrefutable visual representation that the software industry is rewriting the same functions endlessly, and that code universalization is inevitable.
+
+Target Audience: Macro-infrastructure analysts, core developers, and the broader open-source community.
+
+Implementation Strategy:
+
+Data Ingestion: Create a pipeline to pull the top 500 most downloaded, permissively licensed NPM packages.
+
+The Universalizer Pipeline: Process the entire corpus through the Yakcc static-extract and intent-matching pipelines, breaking them down into triplets and atomic blocks.
+
+The Visualization: Build a WebGL or D3.js interactive data-flow graph.
+
+The Output Artifact: An animation showing tens of thousands of disparate, identically functioning boilerplate functions (the "Furnace of the Absurd") gravitationally collapsing into a tightly clustered core of a few hundred single, immutable primitives.
+
+GitHub Project Deliverables:
+
+[ ] demos/collapse/ingestor.ts: Script to pull and prep the NPM corpus.
+
+[ ] demos/collapse/canonicalizer.ts: The batch processing script to generate the node/edge data.
+
+[ ] demos/collapse/ui/: A lightweight frontend to render the visual cluster collapse.
+
+5. Execution Timeline & Next Steps
+Repo Initialization: Create the benchmarks/ and demos/ directories in the Yakcc monorepo.
+
+Milestone 1: Lock in the JSON corpus for the 10k task simulation (Arbitrage Demo). This is the fastest path to a financial proof.
+
+Milestone 2: Finalize the AST traversal logic required for the live shave visualization (Interdiction Demo).
+
+Milestone 3: Run the batch ingestion for the Global Collapse graph.
